@@ -1,0 +1,12 @@
+{
+  "name": "aditya-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aditya Studio photography website",
+  "main": "server.js",
+  "scripts": {
+    "start": "python server.py",
+    "start:node": "node server.js",
+    "dev": "python server.py"
+  }
+}

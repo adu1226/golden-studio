@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Golden Studio | Wedding Photography & Cinematic Films</title>
+<meta name="description" content="Golden Studio provides premium wedding, pre-wedding, haldi, birthday and corporate photography and cinematic films.">
+<meta name="theme-color" content="#090909">
+<meta property="og:title" content="Golden Studio | Photography & Films">
+<meta property="og:description" content="Cinematic wedding photography, films and luxury celebrations.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{--accent:#e5aa73;--accent-strong:#c9824a;--bg:#090909;--surface:#111;--surface-2:#171717;--text:#f8f5ef;--muted:#aaa59e}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+html{scroll-behavior:smooth}body{background:var(--bg);color:var(--text);overflow-x:hidden}img{display:block}section{position:relative;padding:110px 6%}section h2{font-family:Georgia,serif;font-size:clamp(38px,5vw,58px);font-weight:500;letter-spacing:-1.5px;margin-bottom:12px}section .sub{color:var(--muted);max-width:620px;margin:0 auto}
+
+/* NAV */
+nav{height:76px;padding:0 6%;display:flex;justify-content:space-between;align-items:center;background:rgba(9,9,9,.82);border-bottom:1px solid rgba(255,255,255,.07);backdrop-filter:blur(18px);position:fixed;inset:0 0 auto;z-index:1000}nav h2{font-family:Georgia,serif;font-size:24px;font-weight:500;color:#fff;white-space:nowrap}.brand-mark{color:var(--accent);font-size:19px;margin-right:8px}nav .links{display:flex;align-items:center;gap:28px}nav a{color:#d7d3cd;text-decoration:none;font-size:13px;letter-spacing:.4px;position:relative}nav a:not(.admin-link):after{content:'';position:absolute;left:0;right:100%;bottom:-8px;height:1px;background:var(--accent);transition:.3s}nav a:hover:after{right:0}nav .admin-link{border:1px solid rgba(229,170,115,.35);padding:8px 12px;border-radius:999px}.menu-toggle{display:none;border:0;background:none;color:#fff;font-size:26px;cursor:pointer}
+
+/* HERO */
+.hero{min-height:100svh;padding:120px 6% 70px;display:grid;place-items:center;text-align:center;background:url('https://images.unsplash.com/photo-1519741497674-611481863552?q=85&w=2000&auto=format&fit=crop') center/cover no-repeat}.hero:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.28) 60%,rgba(0,0,0,.7)),linear-gradient(180deg,rgba(0,0,0,.18),rgba(0,0,0,.72))}.hero .content{position:relative;z-index:1;max-width:980px}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:5px;font-size:12px;margin-bottom:18px}.hero h1{font-family:Georgia,serif;font-size:clamp(54px,8vw,104px);line-height:.95;font-weight:500;letter-spacing:-4px;text-wrap:balance}.hero h1 em{color:var(--accent);font-weight:500}.hero p{margin:24px auto 0;color:#ddd8d1;font-size:clamp(15px,2vw,19px);letter-spacing:.3px}.cta{margin-top:36px;display:flex;gap:12px;justify-content:center}.btn{min-width:180px;padding:15px 24px;border-radius:2px;border:1px solid rgba(255,255,255,.24);background:rgba(10,10,10,.35);color:#fff;cursor:pointer;font-size:13px;letter-spacing:.8px;text-transform:uppercase;transition:.25s}.btn.primary{background:var(--accent);border-color:var(--accent);color:#111}.btn:hover{transform:translateY(-3px);background:#f0bd8d;border-color:#f0bd8d;color:#111}.hero-stats{position:absolute;z-index:2;left:6%;right:6%;bottom:28px;display:grid;grid-template-columns:repeat(3,1fr);max-width:620px;border-top:1px solid rgba(255,255,255,.2);text-align:left}.hero-stats div{padding-top:14px}.hero-stats b{display:block;font-family:Georgia,serif;font-size:25px}.hero-stats span{color:#bbb;font-size:11px;text-transform:uppercase;letter-spacing:1.5px}
+
+section:not(.hero){text-align:center}.section-head{max-width:760px;margin:0 auto 42px}.section-head .line{width:55px;height:1px;background:var(--accent);margin:16px auto}
+
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:24px 0 34px}.chip{padding:10px 16px;border:1px solid #302e2b;border-radius:999px;background:#111;color:#bbb;cursor:pointer;font-size:12px;transition:.25s}.chip:hover,.chip.active{background:var(--accent);border-color:var(--accent);color:#111}.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;max-width:1380px;margin:auto}.card{grid-column:span 4;height:430px;background:var(--surface);border-radius:3px;overflow:hidden;position:relative;box-shadow:none}.card:nth-child(1),.card:nth-child(4){grid-column:span 5}.card:nth-child(2),.card:nth-child(5){grid-column:span 3}.card:nth-child(3){grid-column:span 4}.card:after{content:'';position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.75));pointer-events:none}.card img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:.65s}.card:hover img{transform:scale(1.055)}.tag{position:absolute;z-index:2;left:18px;bottom:18px;color:#fff;font-size:12px;text-transform:uppercase;letter-spacing:2px}.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:2000}.lightbox img{max-width:92%;max-height:88%;object-fit:contain}.lightbox span{position:absolute;top:20px;right:28px;font-size:38px;cursor:pointer}
+
+#services{background:#0d0d0d}.flex{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:1200px;margin:42px auto 0}.box{min-height:190px;padding:34px 28px;background:linear-gradient(145deg,#171717,#101010);border:1px solid #242424;text-align:left;display:flex;flex-direction:column;justify-content:flex-end;transition:.3s}.box-icon{font-size:26px;color:var(--accent);margin-bottom:auto}.box strong{font-family:Georgia,serif;font-size:22px;font-weight:500}.box:hover{transform:translateY(-7px);border-color:rgba(229,170,115,.55)}
+
+#pricing{background:#090909}.price{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1100px;margin:42px auto 0}.plan{position:relative;padding:42px 28px;border:1px solid #292929;background:#111;transition:.3s}.plan.featured{border-color:var(--accent);transform:translateY(-10px)}.plan.featured:before{content:'Most Popular';position:absolute;top:0;left:50%;transform:translate(-50%,-50%);background:var(--accent);color:#111;padding:7px 13px;font-size:10px;text-transform:uppercase;letter-spacing:1.5px}.plan h3{font-family:Georgia,serif;font-size:25px;font-weight:500}.plan .amt{font-family:Georgia,serif;font-size:44px;margin:20px 0 8px}.plan p{color:var(--muted)}.plan{cursor:pointer}.plan:hover{border-color:var(--accent);transform:translateY(-6px)}.plan.featured:hover{transform:translateY(-16px)}.plan.selected{border-color:var(--accent)!important;box-shadow:0 0 0 1px var(--accent)}
+
+.reviews{background:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=85&w=1800&auto=format&fit=crop') center/cover fixed}.reviews:before{content:'';position:absolute;inset:0;background:rgba(0,0,0,.82)}.reviews>*{position:relative}.review-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:900px;margin:38px auto 0}.rev{margin:0;padding:28px;border:1px solid rgba(255,255,255,.12);background:rgba(15,15,15,.72);color:#ddd;text-align:left;font-family:Georgia,serif;font-size:18px;font-style:normal}
+
+#book{background:#0d0d0d}.booking-wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:60px;max-width:1100px;margin:42px auto 0;text-align:left}.booking-copy{padding-top:20px}.booking-copy h2{text-align:left}.booking-copy p{color:var(--muted);line-height:1.8}.booking-copy .details{margin-top:30px;padding-top:22px;border-top:1px solid #292929}.form{background:#141414;border:1px solid #282828;padding:32px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form input,.form select,.form textarea{width:100%;padding:14px 15px;border:1px solid #303030;border-radius:2px;background:#0d0d0d;color:#fff;outline:none}.form textarea{grid-column:1/-1;resize:vertical}.form input:focus,.form textarea:focus,.form select:focus{border-color:var(--accent)}.form input::placeholder,.form textarea::placeholder{color:#777}.form button{width:100%;margin-top:12px;min-height:52px;border:0;border-radius:2px;background:var(--accent);color:#111;text-transform:uppercase;letter-spacing:1.5px;font-size:12px;cursor:pointer}.form button:disabled{opacity:.65}.form button:hover{background:#f0bd8d}.form input[type='date']{color-scheme:dark}#bookingStatus{display:none;margin-top:14px;padding:12px;border-radius:2px;text-align:center}#bookingStatus.error{color:#ffb3b3;border:1px solid rgba(255,100,100,.35)}#bookingStatus.success{color:#b9ffc2;border:1px solid rgba(100,255,130,.35)}
+
+#contact{padding:70px 6%;background:#080808}.contact-row{display:flex;justify-content:center;gap:38px;flex-wrap:wrap;color:#bbb}footer{border-top:1px solid #1e1e1e;background:#080808;padding:24px;text-align:center;color:#777;font-size:12px}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}.reveal.visible{opacity:1;transform:none}@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+@media(max-width:900px){nav{height:68px}.menu-toggle{display:block}nav .links{display:none;position:absolute;top:68px;left:0;right:0;padding:22px 6%;background:#0d0d0d;border-bottom:1px solid #292929;flex-direction:column;align-items:flex-start;gap:18px}nav .links.open{display:flex}.hero{padding-top:100px}.hero h1{letter-spacing:-2px}.hero-stats{display:none}.grid{grid-template-columns:repeat(2,1fr)}.card,.card:nth-child(n){grid-column:auto;height:360px}.flex,.price{grid-template-columns:1fr 1fr}.plan.featured{transform:none}.booking-wrap{grid-template-columns:1fr}.reviews{background-attachment:scroll}}
+@media(max-width:600px){section{padding:82px 20px}.hero{min-height:720px;padding:110px 20px 60px}.hero h1{font-size:48px}.hero p{font-size:14px}.cta{flex-direction:column;align-items:center}.btn{width:100%;max-width:280px}.grid{grid-template-columns:1fr}.card,.card:nth-child(n){height:390px}.flex,.price,.review-grid{grid-template-columns:1fr}.box{min-height:170px}.booking-wrap{gap:28px}.form{padding:20px}.form-grid{grid-template-columns:1fr}.form textarea{grid-column:auto}.contact-row{flex-direction:column;gap:12px}}
+@media(max-width:480px){section{padding:70px 16px}nav{padding:0 16px}nav h2{font-size:17px}.hero{min-height:680px;padding:88px 16px 42px}.hero h1{font-size:43px}.hero p{font-size:13px}.cta{width:100%;gap:10px}.btn{max-width:none;min-width:0}.hero-stats{display:none}.section-head{margin-bottom:28px}section h2{font-size:36px}.grid{grid-template-columns:1fr}.card,.card:nth-child(n){height:360px}.filters{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.chip{white-space:nowrap}.flex{grid-template-columns:1fr}.box{min-height:140px}.review-grid{gap:10px}.rev{font-size:16px;padding:22px}.booking-wrap{margin-top:28px}.booking-copy p{font-size:14px}.form{padding:16px}.form input,.form select,.form textarea{font-size:16px;padding:13px}.form button{min-height:50px}.contact-row{gap:10px}.contact-row a{font-size:13px}.lightbox img{max-width:96%;max-height:82%}.lightbox span{top:12px;right:16px}footer{font-size:11px;padding:20px 16px}}
+@media(max-width:360px){.hero h1{font-size:38px}.hero p{font-size:12px}.card,.card:nth-child(n){height:320px}nav h2{font-size:15px}.btn{padding:13px 16px}}
+
+body{min-width:320px}.hero,.card,.box,.plan,.form,nav,.contact-row{-webkit-tap-highlight-color:transparent}
+@media(max-width:1100px){nav{padding:0 4%}nav .links{gap:18px}.grid{gap:12px}.card{height:360px}.booking-wrap{gap:36px}.flex{gap:12px}}
+@media(max-width:768px){nav{height:66px;padding:0 20px}nav h2{font-size:19px}.brand-mark{font-size:15px}nav .links{top:66px;height:max-content;max-height:calc(100vh - 66px);overflow-y:auto}.hero{min-height:min(760px,100svh);padding:96px 20px 50px;background-position:center}.hero h1{font-size:clamp(42px,13vw,68px);line-height:1}.hero p{max-width:520px;line-height:1.7}.eyebrow{letter-spacing:3px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.card,.card:nth-child(n){grid-column:auto;height:300px}.tag{left:12px;bottom:12px;font-size:10px}.filters{gap:6px}.chip{padding:9px 12px}.flex{grid-template-columns:repeat(2,minmax(0,1fr))}.box{min-height:150px}.price{grid-template-columns:1fr}.plan.featured{transform:none}.review-grid{grid-template-columns:1fr}.booking-wrap{grid-template-columns:1fr}.booking-copy h2{text-align:center}.booking-copy{text-align:center}.form-grid{grid-template-columns:1fr}.form textarea{grid-column:auto}.contact-row{align-items:center}.reveal{transform:translateY(16px)}}
+@media(max-width:480px){section{padding:70px 16px}nav{padding:0 16px}nav h2{font-size:17px}.hero{min-height:680px;padding:88px 16px 42px}.hero h1{font-size:43px}.hero p{font-size:13px}.cta{width:100%;gap:10px}.btn{max-width:none;min-width:0}.hero-stats{display:none}.section-head{margin-bottom:28px}section h2{font-size:36px}.grid{grid-template-columns:1fr}.card,.card:nth-child(n){height:360px}.filters{justify-content:flex-start;overflow-x:auto;flex-wrap:nowrap;padding-bottom:4px}.chip{white-space:nowrap}.flex{grid-template-columns:1fr}.box{min-height:140px}.review-grid{gap:10px}.rev{font-size:16px;padding:22px}.booking-wrap{margin-top:28px}.booking-copy p{font-size:14px}.form{padding:16px}.form input,.form select,.form textarea{font-size:16px;padding:13px}.form button{min-height:50px}.contact-row{gap:10px}.contact-row a{font-size:13px}.lightbox img{max-width:96%;max-height:82%}.lightbox span{top:12px;right:16px}footer{font-size:11px;padding:20px 16px}}
+@media(max-width:360px){.hero h1{font-size:38px}.hero p{font-size:12px}.card,.card:nth-child(n){height:320px}nav h2{font-size:15px}.btn{padding:13px 16px}}
+</style>
+
+<script>
+function filterImages(cat, button){
+  document.querySelectorAll('.card').forEach(c=>{
+    c.style.display = (cat==='all' || c.dataset.cat===cat)?'block':'none';
+  });
+  document.querySelectorAll('.chip').forEach(b=>b.classList.remove('active'));
+  button.classList.add('active');
+}
+function toggleMenu(){document.getElementById('navLinks').classList.toggle('open')}
+function closeMenu(){document.getElementById('navLinks').classList.remove('open')}
+function openImg(src){
+  document.getElementById('lightbox').style.display='flex';
+  document.getElementById('lbimg').src=src;
+  document.body.style.overflow='hidden';
+}
+function closeImg(){
+  document.getElementById('lightbox').style.display='none';
+  document.body.style.overflow='';
+}
+async function submitForm(){
+  const form = document.getElementById('bookingForm');
+  const button = document.getElementById('bookingButton');
+  const status = document.getElementById('bookingStatus');
+
+  if (!form.checkValidity()) {
+    form.reportValidity();
+    return;
+  }
+
+  const booking = {
+    name: form.elements.name.value.trim(),
+    email: form.elements.email.value.trim(),
+    phone: form.elements.phone.value.trim(),
+    address: form.elements.address.value.trim(),
+    event: form.elements.event.value,
+    date: form.elements.date.value,
+    message: form.elements.message.value.trim(),
+    package: form.elements.package.value,
+    paymentStatus: form.elements.paymentStatus.value
+  };
+
+  status.style.display = 'block';
+  status.textContent = '';
+  status.className = '';
+
+  if (booking.name.length < 2) return showBookingStatus('Please enter your name.', 'error');
+  if (!/^\S+@\S+\.\S+$/.test(booking.email)) return showBookingStatus('Please enter a valid email.', 'error');
+  const phoneDigits = booking.phone.replace(/\D/g, '');
+  if (phoneDigits.length < 10 || phoneDigits.length > 15) return showBookingStatus('Please enter a valid phone number.', 'error');
+  if (booking.address.length < 5) return showBookingStatus('Please enter your full address.', 'error');
+  if (booking.event === 'Select Event') return showBookingStatus('Please select an event.', 'error');
+  if (!booking.date) return showBookingStatus('Please select a shoot date.', 'error');
+  if (!booking.package) return showBookingStatus('Please choose a package from the pricing section.', 'error');
+
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  if (new Date(`${booking.date}T00:00:00`) < today) return showBookingStatus('Please select a future shoot date.', 'error');
+
+  let whatsappWindow = null;
+  try {
+    whatsappWindow = window.open('about:blank', '_blank');
+  } catch (_) {}
+
+  button.disabled = true;
+  button.textContent = 'Sending...';
+  try {
+    const response = await fetch('/api/bookings', {
+      method: 'POST',
+      headers: {'Content-Type':'application/json', 'Accept':'application/json'},
+      cache: 'no-store',
+      body: JSON.stringify(booking)
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.message || 'Booking failed');
+
+    showBookingStatus(`Booking confirmed! Your booking ID: ${result.bookingId}`, 'success');
+    form.reset();
+    setMinimumDate();
+
+    if (result.whatsappUrl) {
+      const whatsappLink = document.createElement('a');
+      whatsappLink.href = result.whatsappUrl;
+      whatsappLink.target = '_blank';
+      whatsappLink.rel = 'noopener noreferrer';
+      whatsappLink.textContent = 'Send booking notification on WhatsApp';
+      whatsappLink.style.display = 'block';
+      whatsappLink.style.marginTop = '10px';
+      whatsappLink.style.color = '#ff8a32';
+      document.getElementById('bookingStatus').appendChild(whatsappLink);
+
+      if (whatsappWindow && !whatsappWindow.closed) {
+        whatsappWindow.location.replace(result.whatsappUrl);
+      }
+    }
+  } catch (error) {
+    if (whatsappWindow && !whatsappWindow.closed) whatsappWindow.close();
+    const message = error instanceof TypeError
+      ? 'Server is not reachable. Please refresh and try again.'
+      : error.message || 'Unable to submit booking. Please try again.';
+    showBookingStatus(message, 'error');
+  } finally {
+    button.disabled = false;
+    button.textContent = 'Confirm Booking';
+  }
+}
+
+function showBookingStatus(message, type){
+  const status = document.getElementById('bookingStatus');
+  status.style.display = 'block';
+  status.textContent = message;
+  status.className = type;
+}
+
+function setMinimumDate(){
+  const dateInput = document.querySelector('#bookingForm input[name="date"]');
+  if (!dateInput) return;
+  const today = new Date();
+  const offset = today.getTimezoneOffset();
+  const localToday = new Date(today.getTime() - offset * 60 * 1000);
+  dateInput.min = localToday.toISOString().split('T')[0];
+}
+
+function selectPackage(name){
+  const packageInput=document.querySelector('#bookingForm input[name="package"]');
+  if(packageInput){packageInput.value=name}
+  document.querySelectorAll('.plan').forEach(plan=>plan.classList.remove('selected'));
+  const selected=[...document.querySelectorAll('.plan')].find(plan=>plan.querySelector('h3')?.textContent===name);
+  if(selected){selected.classList.add('selected')}
+  document.getElementById('book').scrollIntoView({behavior:'smooth'});
+}
+
+window.addEventListener('DOMContentLoaded',()=>{
+  setMinimumDate();
+  const targets=document.querySelectorAll('section:not(.hero),.card,.box,.plan,.rev');
+  targets.forEach(element=>element.classList.add('reveal'));
+  const observer=new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})
+  },{threshold:.12});
+  targets.forEach(element=>observer.observe(element));
+});
+document.addEventListener('keydown',event=>{if(event.key==='Escape')closeImg()});
+</script>
+</head>
+<body>
+
+<nav>
+  <h2><span class="brand-mark">✦</span>GOLDEN Studio</h2>
+  <button class="menu-toggle" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+  <div class="links" id="navLinks">
+    <a href="#" onclick="closeMenu()">Home</a>
+    <a href="#portfolio" onclick="closeMenu()">Portfolio</a>
+    <a href="#services" onclick="closeMenu()">Services</a>
+    <a href="#pricing" onclick="closeMenu()">Packages</a>
+    <a href="#book" onclick="closeMenu()">Book</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="content">
+    <div class="eyebrow">Golden Studio · Photography & Films</div>
+    <h1>Stories worth <em>remembering.</em></h1>
+    <p>Wedding · Pre-Wedding · Haldi · Engagement · Birthday · Corporate</p>
+    <div class="cta">
+      <button class="btn primary" onclick="document.getElementById('book').scrollIntoView({behavior:'smooth'})">Reserve a Shoot</button>
+      <button class="btn" onclick="document.getElementById('portfolio').scrollIntoView({behavior:'smooth'})">Explore Our Work</button>
+    </div>
+  </div>
+  <div class="hero-stats"><div><b>500+</b><span>Stories Captured</span></div><div><b>8+</b><span>Years of Craft</span></div><div><b>100%</b><span>Memories Preserved</span></div></div>
+</section>
+
+<section id="portfolio">
+  <div class="section-head"><h2>Selected Stories</h2><div class="line"></div><p class="sub">Honest moments, elegant compositions and films made to feel timeless.</p></div>
+  <div class="filters">
+    <button class="chip active" onclick="filterImages('all', this)">All Stories</button>
+    <button class="chip" onclick="filterImages('wedding', this)">Wedding</button>
+    <button class="chip" onclick="filterImages('prewedding', this)">Pre-Wedding</button>
+    <button class="chip" onclick="filterImages('haldi', this)">Haldi</button>
+    <button class="chip" onclick="filterImages('birthday', this)">Birthday</button>
+    <button class="chip" onclick="filterImages('corporate', this)">Corporate</button>
+  </div>
+  <div class="grid">
+    <div class="card" data-cat="wedding"><span class="tag">Wedding Stories</span><img loading="lazy" decoding="async" alt="Wedding photography" onclick="openImg(this.src)" src="https://images.unsplash.com/photo-1529634893366-5c8b3c4cfc9d?q=85&w=1000&auto=format&fit=crop"></div>
+    <div class="card" data-cat="prewedding"><span class="tag">Pre-Wedding</span><img loading="lazy" decoding="async" alt="Pre-wedding photography" onclick="openImg(this.src)" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=85&w=1000&auto=format&fit=crop"></div>
+    <div class="card" data-cat="haldi"><span class="tag">Haldi Celebration</span><img loading="lazy" decoding="async" alt="Haldi photography" onclick="openImg(this.src)" src="https://images.unsplash.com/photo-1606214174585-fe31582dc6ee?q=85&w=1000&auto=format&fit=crop"></div>
+    <div class="card" data-cat="birthday"><span class="tag">Private Events</span><img loading="lazy" decoding="async" alt="Birthday photography" onclick="openImg(this.src)" src="https://images.unsplash.com/photo-1464349095431-e9a21285b5f3?q=85&w=1000&auto=format&fit=crop"></div>
+    <div class="card" data-cat="corporate"><span class="tag">Brand & Corporate</span><img loading="lazy" decoding="async" alt="Corporate photography" onclick="openImg(this.src)" src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?q=85&w=1000&auto=format&fit=crop"></div>
+  </div>
+</section>
+
+<div id="lightbox" class="lightbox" onclick="closeImg()"><span>&times;</span><img id="lbimg" alt="Expanded portfolio"></div>
+
+<section id="services">
+  <div class="section-head"><h2>Our Expertise</h2><div class="line"></div><p class="sub">Thoughtful direction, cinematic coverage and a beautifully finished collection.</p></div>
+  <div class="flex">
+    <div class="box"><span class="box-icon">01</span><strong>Wedding Coverage</strong></div>
+    <div class="box"><span class="box-icon">02</span><strong>Cinematic Films</strong></div>
+    <div class="box"><span class="box-icon">03</span><strong>Pre-Wedding Stories</strong></div>
+    <div class="box"><span class="box-icon">04</span><strong>Private Celebrations</strong></div>
+    <div class="box"><span class="box-icon">05</span><strong>Brand Photography</strong></div>
+    <div class="box"><span class="box-icon">06</span><strong>Albums & Prints</strong></div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="section-head"><h2>Experience Collections</h2><div class="line"></div><p class="sub">Choose a starting point. Every collection can be tailored to your celebration.</p></div>
+  <div class="price">
+    <div class="plan" onclick="selectPackage('Essential')"><h3>Essential</h3><div class="amt">₹10,000</div><p>One day · Photography coverage</p></div>
+    <div class="plan featured" onclick="selectPackage('Signature')"><h3>Signature</h3><div class="amt">₹25,000</div><p>Photo + cinematic video coverage</p></div>
+    <div class="plan" onclick="selectPackage('Heirloom')"><h3>Heirloom</h3><div class="amt">₹50,000</div><p>Cinematic film · Album · Premium edits</p></div>
+  </div>
+</section>
+
+<section class="reviews">
+  <div class="section-head"><h2>Kind Words</h2><div class="line"></div></div>
+  <div class="review-grid"><p class="rev">“Every frame feels effortless and emotional. Our wedding truly looks like a film.”</p><p class="rev">“Professional, warm and incredibly attentive. The final memories exceeded all expectations.”</p></div>
+</section>
+
+<section id="book">
+  <div class="booking-wrap">
+    <div class="booking-copy"><div class="eyebrow">Reserve Your Date</div><h2>Let’s create something beautiful.</h2><p>Share your event details and our team will follow up with availability and the best collection for your celebration.</p><div class="details"><p>Photography · Films · Albums · Prints</p></div></div>
+    <div class="form">
+      <form id="bookingForm" onsubmit="event.preventDefault(); submitForm()">
+        <div class="form-grid">
+          <input type="text" name="name" placeholder="Full name" required>
+          <input type="email" name="email" placeholder="Email address" required>
+          <input type="tel" name="phone" placeholder="Phone number" autocomplete="tel" required>
+          <select name="event"><option>Select Event</option><option>Wedding</option><option>Pre-Wedding</option><option>Haldi</option><option>Birthday</option><option>Corporate</option></select>
+          <textarea name="address" placeholder="Full address" rows="2" required></textarea>
+          <input type="date" name="date" required>
+          <textarea name="message" placeholder="Tell us about your vision" rows="4"></textarea>
+          <input type="hidden" name="package" value="">
+          <input type="hidden" name="paymentStatus" value="pending">
+        </div>
+        <button type="submit" id="bookingButton">Reserve Your Shoot</button>
+        <div id="bookingStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-head"><h2>Contact</h2><div class="line"></div></div>
+  <div class="contact-row"><a href="mailto:ukeyaditya6@gmail.com">📧 ukeyaditya6@gmail.com</a><a href="tel:+917350745098">📱 +91 7350745098</a><a href="https://wa.me/917350745098" target="_blank" rel="noopener noreferrer">WhatsApp · +91 7350745098</a><a href="https://instagram.com/adu_1226" target="_blank" rel="noopener noreferrer">📷 @adu_1226</a></div>
+</section>
+
+<footer>© 2026 Golden Studio · Photography & Films</footer>
+
+</body>
+</html>
