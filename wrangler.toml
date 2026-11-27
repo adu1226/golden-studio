@@ -4,8 +4,8 @@ pages_build_output_dir = "."
 [[d1_databases]]
 binding = "DB"
 database_name = "golden-studio-db"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "79ee4b67-3df1-4c28-926e-995f1ebfa8b3"
 
 [vars]
-WHATSAPP_NUMBER = "917350745098"
+WHATSAPP_NUMBER = "7350745098"
 ADMIN_PASSWORD = "admin123"
