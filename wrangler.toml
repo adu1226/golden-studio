@@ -1,0 +1,11 @@
+name = "golden-studio"
+pages_build_output_dir = "."
+
+[[d1_databases]]
+binding = "DB"
+database_name = "golden-studio-db"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"
+
+[vars]
+WHATSAPP_NUMBER = "917350745098"
+ADMIN_PASSWORD = "admin123"
